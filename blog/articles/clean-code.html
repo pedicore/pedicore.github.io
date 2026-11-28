@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Practical principles of clean code, readable C++, naming, functions, comments, and refactoring.">
+  <title>Clean Code | Pedram Ramin</title>
+  <link rel="stylesheet" href="../blog.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../../">
+        <span class="brand-icon">&lt;/&gt;</span>
+        pedram<span class="accent">.dev</span>
+      </a>
+      <nav>
+        <a href="../../">Portfolio</a>
+        <a class="active" href="../">Blog</a>
+        <a href="../../#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="article-shell">
+    <a class="back-link" href="../">← Back to all articles</a>
+
+    <div class="article-label">SOFTWARE CRAFTSMANSHIP · 6 MIN READ</div>
+
+    <h1>Clean Code: Writing Code That Humans Can Understand</h1>
+
+    <p class="lead">
+      Code is read far more often than it is written.
+      Making it understandable is one of the most valuable
+      habits a developer can build.
+    </p>
+
+    <h2>What is clean code?</h2>
+    <p>
+      Clean code is code that communicates its purpose clearly.
+      It is easy to follow, test, debug, and modify.
+      It is not necessarily the shortest or most clever solution.
+      Often, the simplest readable solution is the best one.
+    </p>
+
+    <h2>1. Meaningful names matter</h2>
+    <p>
+      Variables and functions should describe their purpose.
+      Compare these two C++ examples.
+    </p>
+
+    <pre><code>// Hard to understand
+int x = 120;
+int y = 7;
+int z = x * y;
+
+// Easier to understand
+int dailyRate = 120;
+int daysWorked = 7;
+int totalPay = dailyRate * daysWorked;</code></pre>
+
+    <p>
+      The second version communicates the meaning of the
+      calculation without additional comments.
+    </p>
+
+    <h2>2. Keep functions focused</h2>
+    <p>
+      A function should have a clear responsibility.
+      Combining validation, calculation, file operations,
+      and user interface logic into one large function
+      makes software difficult to maintain.
+    </p>
+
+    <pre><code>#include &lt;iostream&gt;
+
+int calculateTotal(int price, int quantity) {
+    return price * quantity;
+}
+
+int main() {
+    int total = calculateTotal(25, 3);
+    std::cout &lt;&lt; "Total: " &lt;&lt; total &lt;&lt; '\n';
+}</code></pre>
+
+    <p>
+      Separating calculation from output makes the logic
+      easier to reuse and test. Real applications should
+      also validate inputs and account for possible overflow.
+    </p>
+
+    <h2>3. Avoid unnecessary duplication</h2>
+    <p>
+      Repeated logic creates maintenance problems.
+      If the same rule appears in five places, changing it
+      may require five separate edits.
+    </p>
+    <p>
+      Extracting genuinely shared behavior into a well-named
+      function can reduce errors. However, avoid creating
+      complicated abstractions just to eliminate a few
+      similar-looking lines.
+    </p>
+
+    <h2>4. Comments should explain why</h2>
+    <p>
+      Good code usually explains what it does.
+      Comments become valuable when they explain why a
+      particular decision was made.
+    </p>
+
+    <pre><code>// Not very useful
+++retryCount;
+
+// Explains an important design decision:
+// Limit retries to avoid overwhelming the service.
+if (retryCount &lt; maxRetries) {
+    ++retryCount;
+}</code></pre>
+
+    <h2>5. Refactor without changing behavior</h2>
+    <p>
+      Refactoring means improving the internal structure of
+      existing code without intentionally changing what
+      the program does.
+    </p>
+
+    <p>
+      A safe workflow is to run tests, make a small change,
+      and run the tests again. Small improvements are easier
+      to review and debug than large rewrites.
+    </p>
+
+    <h2>6. Readability beats cleverness</h2>
+    <p>
+      A complicated one-line expression may look impressive,
+      but software development is not a competition to write
+      the fewest characters.
+    </p>
+
+    <p>
+      Clear control flow, consistent formatting, and
+      predictable names make collaboration easier.
+    </p>
+
+    <h2>My perspective</h2>
+    <div class="article-note">
+      As I continue developing my C++ skills, I want to
+      focus not only on making programs work, but also
+      on making them easier to understand, debug,
+      and extend.
+    </div>
+
+    <h2>Final thoughts</h2>
+    <p>
+      Clean code is not about perfection.
+      Readability, performance, safety, and project
+      requirements sometimes involve trade-offs.
+      The goal is to make thoughtful decisions and
+      leave the codebase better than you found it.
+    </p>
+
+    <p><strong>What makes code clean in your opinion?</strong></p>
+
+    <div class="article-end">
+      <a class="back-link" href="../">← Explore more articles</a>
+    </div>
+  </main>
+
+  <footer class="footer container">
+    <span>© 2026 Pedram Ramin</span>
+    <a href="../../">Portfolio ↑</a>
+  </footer>
+</body>
+</html>
