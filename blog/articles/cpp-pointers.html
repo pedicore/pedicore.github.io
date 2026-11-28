@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Understanding C++ pointers, memory addresses, dereferencing, nullptr, lifetime, and smart pointers.">
+  <title>Understanding Pointers in C++ | Pedram Ramin</title>
+  <link rel="stylesheet" href="../blog.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../../">
+        <span class="brand-icon">&lt;/&gt;</span>
+        pedram<span class="accent">.dev</span>
+      </a>
+      <nav>
+        <a href="../../">Portfolio</a>
+        <a class="active" href="../">Blog</a>
+        <a href="../../#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="article-shell">
+    <a class="back-link" href="../">← Back to all articles</a>
+
+    <div class="article-label">C++ FUNDAMENTALS · 8 MIN READ</div>
+
+    <h1>Understanding Pointers in Modern C++</h1>
+
+    <p class="lead">
+      Pointers are one of the most powerful concepts in C++.
+      Understanding them helps us understand memory,
+      object lifetime, and how programs manage resources.
+    </p>
+
+    <h2>1. What is a pointer?</h2>
+    <p>
+      A pointer is a variable that stores a memory address.
+      Instead of holding an integer directly, a pointer
+      can refer to an integer stored somewhere else.
+    </p>
+
+    <pre><code>#include &lt;iostream&gt;
+
+int main() {
+    int number = 42;
+    int* ptr = &amp;number;
+
+    std::cout &lt;&lt; number &lt;&lt; '\n';
+    std::cout &lt;&lt; *ptr &lt;&lt; '\n';
+}</code></pre>
+
+    <p>
+      Here, <code>&amp;number</code> obtains the address of
+      the variable, while <code>*ptr</code> accesses the
+      value stored at that address.
+    </p>
+
+    <h2>2. The meaning of * and &amp;</h2>
+    <p>
+      These two operators are fundamental when working
+      with pointers.
+    </p>
+
+    <ul>
+      <li><code>&amp;variable</code> obtains an object's address.</li>
+      <li><code>int* ptr</code> declares a pointer to an integer.</li>
+      <li><code>*ptr</code> dereferences the pointer.</li>
+    </ul>
+
+    <pre><code>int score = 50;
+int* pointer = &amp;score;
+
+*pointer = 100;
+
+// score is now 100</code></pre>
+
+    <p>
+      Modifying the value through the pointer changes
+      the original variable.
+    </p>
+
+    <h2>3. Null pointers</h2>
+    <p>
+      A pointer does not always point to an object.
+      Modern C++ uses <code>nullptr</code> to represent
+      a null pointer.
+    </p>
+
+    <pre><code>#include &lt;iostream&gt;
+
+int main() {
+    int* ptr = nullptr;
+
+    if (ptr != nullptr) {
+        std::cout &lt;&lt; *ptr &lt;&lt; '\n';
+    }
+}</code></pre>
+
+    <p>
+      Dereferencing a null pointer results in undefined
+      behavior. A pointer must refer to a valid object
+      before we dereference it.
+    </p>
+
+    <h2>4. Dangling pointers</h2>
+    <p>
+      A dangling pointer refers to an object whose
+      lifetime has ended.
+    </p>
+
+    <pre><code>// Incorrect: do not use this pattern.
+int* getPointer() {
+    int local = 10;
+    return &amp;local;
+}</code></pre>
+
+    <p>
+      The local variable disappears when the function
+      returns. Dereferencing the returned pointer would
+      be undefined behavior.
+    </p>
+
+    <p>
+      In this example, returning the value directly
+      is the better solution.
+    </p>
+
+    <pre><code>int getValue() {
+    return 10;
+}</code></pre>
+
+    <h2>5. Raw pointers and ownership</h2>
+    <p>
+      Raw pointers do not automatically manage the
+      lifetime of dynamically allocated objects.
+      Manual resource management can introduce memory
+      leaks and dangling pointers.
+    </p>
+
+    <p>
+      Modern C++ encourages RAII, standard containers,
+      and smart pointers when ownership needs to be
+      represented explicitly.
+    </p>
+
+    <h2>6. Smart pointers with unique_ptr</h2>
+    <p>
+      <code>std::unique_ptr</code> represents exclusive
+      ownership of an object and automatically destroys
+      that object when its owner is destroyed.
+    </p>
+
+    <pre><code>#include &lt;iostream&gt;
+#include &lt;memory&gt;
+
+int main() {
+    auto number = std::make_unique&lt;int&gt;(42);
+
+    std::cout &lt;&lt; *number &lt;&lt; '\n';
+}</code></pre>
+
+    <p>
+      This is a safer way to manage dynamically allocated
+      objects when exclusive ownership is required.
+      Not every pointer needs to be a smart pointer:
+      non-owning raw pointers can still be useful.
+    </p>
+
+    <h2>7. Pointers vs. references</h2>
+    <p>
+      Both pointers and references can provide access
+      to an existing object, but their semantics differ.
+    </p>
+
+    <pre><code>int value = 5;
+
+int&amp; reference = value;
+int* pointer = &amp;value;
+
+reference = 7;
+*pointer = 9;
+
+// value is now 9</code></pre>
+
+    <p>
+      A reference must be initialized to refer to an
+      object, while a pointer can be null or changed
+      to point somewhere else.
+    </p>
+
+    <h2>My perspective</h2>
+    <div class="article-note">
+      Understanding pointers is not only about learning
+      syntax. It is about understanding object lifetime,
+      memory access, and ownership. These concepts are
+      essential for writing reliable C++ applications.
+    </div>
+
+    <h2>Final thoughts</h2>
+    <p>
+      Pointers remain an important part of C++, even
+      with modern tools such as smart pointers and
+      standard containers.
+    </p>
+
+    <p>
+      The key is to understand when a pointer is valid,
+      what object it refers to, and who owns that object.
+    </p>
+
+    <p><strong>Which pointer concept was hardest for you to learn?</strong></p>
+
+    <div class="article-end">
+      <a class="back-link" href="../">← Explore more articles</a>
+    </div>
+  </main>
+
+  <footer class="footer container">
+    <span>© 2026 Pedram Ramin</span>
+    <a href="../../">Portfolio ↑</a>
+  </footer>
+</body>
+</html>
