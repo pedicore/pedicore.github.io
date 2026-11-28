@@ -4,17 +4,24 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Programming articles about C++, clean code, and software development by Pedram Ramin.">
+  <meta name="description" content="Programming articles about C++, clean code, performance, memory management, and software engineering by Pedram Ramin.">
   <meta name="theme-color" content="#080d1b">
+
   <title>Developer Blog | Pedram Ramin</title>
+
   <link rel="stylesheet" href="blog.css">
 </head>
+
 <body>
+
+  <!-- Background Effects -->
   <div class="ambient ambient-one"></div>
   <div class="ambient ambient-two"></div>
 
+  <!-- Navigation -->
   <header class="site-header">
     <div class="container nav-inner">
+
       <a class="brand" href="../">
         <span class="brand-icon">&lt;/&gt;</span>
         pedram<span class="accent">.dev</span>
@@ -26,11 +33,15 @@
         <a class="active" href="./">Blog</a>
         <a href="../#contact">Contact</a>
       </nav>
+
     </div>
   </header>
 
   <main class="container">
+
+    <!-- Hero Section -->
     <section class="hero">
+
       <div class="eyebrow">
         <span class="status-dot"></span>
         DEVELOPER JOURNAL
@@ -42,112 +53,269 @@
       </h1>
 
       <p class="hero-description">
-        Exploring C++, software engineering, and the art of
-        writing better code. A collection of practical lessons,
-        experiments, and things I learn while building.
+        Exploring C++, software engineering, performance,
+        memory management, and the art of writing better code.
+        A collection of practical lessons, experiments,
+        and ideas I discover while building software.
       </p>
 
       <div class="hero-actions">
+
         <a class="button-primary" href="#articles">
           Explore articles <span>↗</span>
         </a>
-        <a class="button-secondary" href="https://github.com/pedicore"
-           target="_blank" rel="noopener noreferrer">
+
+        <a class="button-secondary"
+           href="https://github.com/pedicore"
+           target="_blank"
+           rel="noopener noreferrer">
           GitHub ↗
         </a>
+
       </div>
 
       <div class="hero-stats">
-        <div><strong>02</strong><span>Articles</span></div>
-        <div><strong>C++</strong><span>Main focus</span></div>
-        <div><strong>∞</strong><span>Always learning</span></div>
+
+        <div>
+          <strong>03</strong>
+          <span>Articles</span>
+        </div>
+
+        <div>
+          <strong>C++</strong>
+          <span>Main focus</span>
+        </div>
+
+        <div>
+          <strong>∞</strong>
+          <span>Always learning</span>
+        </div>
+
       </div>
+
     </section>
 
+    <!-- Articles Section -->
     <section class="articles-section" id="articles">
+
       <div class="section-heading">
+
         <div>
-          <span class="section-kicker">THE KNOWLEDGE BASE</span>
-          <h2>Latest <span class="gradient-text">Articles</span></h2>
+          <span class="section-kicker">
+            THE KNOWLEDGE BASE
+          </span>
+
+          <h2>
+            Latest <span class="gradient-text">Articles</span>
+          </h2>
         </div>
-        <span class="article-count">02 POSTS</span>
+
+        <span class="article-count">03 POSTS</span>
+
       </div>
 
       <div class="article-grid">
+
+        <!-- ARTICLE 1: WHY C++ MATTERS -->
         <article class="article-card">
-          <div class="card-art clean-art">
-            <div class="art-label">SOFTWARE CRAFTSMANSHIP</div>
-            <div class="art-symbol">{ clean }</div>
-            <div class="art-subtitle">READABILITY · DESIGN · QUALITY</div>
+
+          <div class="card-art pointer-art">
+
+            <div class="art-label">
+              FEATURED · ENGINEERING DEEP DIVE
+            </div>
+
+            <div class="art-symbol">
+              C<span>++</span>
+            </div>
+
+            <div class="art-subtitle">
+              PERFORMANCE · MEMORY · CONTROL
+            </div>
+
           </div>
 
           <div class="card-content">
+
             <div class="card-meta">
-              <span class="category">BEST PRACTICES</span>
+              <span class="category">
+                C++ DEVELOPMENT
+              </span>
+              <span>12 MIN READ</span>
+            </div>
+
+            <h3>
+              Why C++ Still Matters:
+              Performance, Control, and the Art
+              of Building Software
+            </h3>
+
+            <p>
+              Why do developers still choose C++?
+              Explore native performance, zero-cost
+              abstractions, memory management, RAII,
+              game engines, desktop applications,
+              and the challenges that make C++
+              both powerful and demanding.
+            </p>
+
+            <a class="read-link"
+               href="articles/why-cpp-matters.html">
+              Read article <span>↗</span>
+            </a>
+
+          </div>
+        </article>
+
+        <!-- ARTICLE 2: CLEAN CODE -->
+        <article class="article-card">
+
+          <div class="card-art clean-art">
+
+            <div class="art-label">
+              SOFTWARE CRAFTSMANSHIP
+            </div>
+
+            <div class="art-symbol">
+              { clean }
+            </div>
+
+            <div class="art-subtitle">
+              READABILITY · DESIGN · QUALITY
+            </div>
+
+          </div>
+
+          <div class="card-content">
+
+            <div class="card-meta">
+              <span class="category">
+                BEST PRACTICES
+              </span>
               <span>6 MIN READ</span>
             </div>
 
-            <h3>Clean Code: Writing Code That Humans Can Understand</h3>
+            <h3>
+              Clean Code: Writing Code
+              That Humans Can Understand
+            </h3>
 
             <p>
-              Good code does more than work. Learn how meaningful
-              names, focused functions, and thoughtful design make
-              software easier to understand and maintain.
+              Good code does more than work.
+              Learn how meaningful names,
+              focused functions, thoughtful
+              abstractions, and readable design
+              make software easier to understand,
+              test, and maintain.
             </p>
 
-            <a class="read-link" href="articles/clean-code.html">
+            <a class="read-link"
+               href="articles/clean-code.html">
               Read article <span>↗</span>
             </a>
+
           </div>
         </article>
 
+        <!-- ARTICLE 3: C++ POINTERS -->
         <article class="article-card">
+
           <div class="card-art pointer-art">
-            <div class="art-label">C++ FUNDAMENTALS</div>
-            <div class="art-symbol">0x<span>2A</span> → *</div>
-            <div class="art-subtitle">MEMORY · ADDRESSES · OWNERSHIP</div>
+
+            <div class="art-label">
+              C++ FUNDAMENTALS
+            </div>
+
+            <div class="art-symbol">
+              0x<span>2A</span> → *
+            </div>
+
+            <div class="art-subtitle">
+              MEMORY · ADDRESSES · OWNERSHIP
+            </div>
+
           </div>
 
           <div class="card-content">
+
             <div class="card-meta">
-              <span class="category">C++ DEVELOPMENT</span>
+              <span class="category">
+                C++ DEVELOPMENT
+              </span>
               <span>8 MIN READ</span>
             </div>
 
-            <h3>Understanding Pointers in Modern C++</h3>
+            <h3>
+              Understanding Pointers
+              in Modern C++
+            </h3>
 
             <p>
-              Pointers are one of the most important C++ concepts.
-              Explore memory addresses, dereferencing, object
-              lifetime, and safer ownership with smart pointers.
+              Pointers are one of the most
+              important C++ concepts.
+              Explore memory addresses,
+              dereferencing, nullptr,
+              object lifetime, dangling
+              pointers, and safer resource
+              management with smart pointers.
             </p>
 
-            <a class="read-link" href="articles/cpp-pointers.html">
+            <a class="read-link"
+               href="articles/cpp-pointers.html">
               Read article <span>↗</span>
             </a>
+
           </div>
         </article>
+
       </div>
     </section>
 
+    <!-- Closing Section -->
     <section class="closing-panel">
-      <span class="section-kicker">BEYOND THE BLOG</span>
-      <h2>Learning by <span class="gradient-text">building.</span></h2>
+
+      <span class="section-kicker">
+        BEYOND THE BLOG
+      </span>
+
+      <h2>
+        Learning by
+        <span class="gradient-text">building.</span>
+      </h2>
+
       <p>
-        My articles reflect concepts I explore while working on
-        personal programming projects. You can follow my progress
-        and explore the source code on GitHub.
+        My articles reflect concepts I explore
+        while working on personal programming
+        projects. I believe the best way to
+        understand software engineering is
+        to combine theory with experimentation
+        and practical development.
       </p>
-      <a class="button-primary" href="https://github.com/pedicore"
-         target="_blank" rel="noopener noreferrer">
+
+      <a class="button-primary"
+         href="https://github.com/pedicore"
+         target="_blank"
+         rel="noopener noreferrer">
         Explore my GitHub ↗
       </a>
+
     </section>
+
   </main>
 
+  <!-- Footer -->
   <footer class="footer container">
-    <span>© 2026 Pedram Ramin. Built with curiosity &amp; code.</span>
-    <a href="../">Back to Portfolio ↑</a>
+
+    <span>
+      © 2026 Pedram Ramin.
+      Built with curiosity &amp; code.
+    </span>
+
+    <a href="../">
+      Back to Portfolio ↑
+    </a>
+
   </footer>
+
 </body>
 </html>
