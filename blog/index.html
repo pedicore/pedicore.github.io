@@ -2,39 +2,152 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blog | Pedram Ramin</title>
-    
-<link rel="stylesheet" href="../style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Programming articles about C++, clean code, and software development by Pedram Ramin.">
+  <meta name="theme-color" content="#080d1b">
+  <title>Developer Blog | Pedram Ramin</title>
+  <link rel="stylesheet" href="blog.css">
 </head>
-
 <body>
-    <div class="wrap">
-        <header class="nav">
-            <a class="logo" href="../index.html">
-                <span class="logo-mark">&lt;/&gt;</span>
-                Pedram Ramin
-            </a>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
 
-            <nav>
-                <a href="../index.html">Portfolio</a>
-                <a href="./">Blog</a>
-            </nav>
-        </header>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../">
+        <span class="brand-icon">&lt;/&gt;</span>
+        pedram<span class="accent">.dev</span>
+      </a>
 
-        <main class="section">
-            <div class="section-head">
-                <span class="section-number">BLOG / ARTICLES</span>
-                <h1>Code, Learn, Build.</h1>
-                <p>
-                    Articles about C++, Python,
-                    and software development.
-                </p>
-            </div>
-        </main>
+      <nav aria-label="Main navigation">
+        <a href="../">Portfolio</a>
+        <a href="../#projects">Projects</a>
+        <a class="active" href="./">Blog</a>
+        <a href="../#contact">Contact</a>
+      </nav>
     </div>
-</body>
+  </header>
 
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">
+        <span class="status-dot"></span>
+        DEVELOPER JOURNAL
+      </div>
+
+      <h1>
+        Ideas. Code.<br>
+        <span class="gradient-text">Better Software.</span>
+      </h1>
+
+      <p class="hero-description">
+        Exploring C++, software engineering, and the art of
+        writing better code. A collection of practical lessons,
+        experiments, and things I learn while building.
+      </p>
+
+      <div class="hero-actions">
+        <a class="button-primary" href="#articles">
+          Explore articles <span>↗</span>
+        </a>
+        <a class="button-secondary" href="https://github.com/pedicore"
+           target="_blank" rel="noopener noreferrer">
+          GitHub ↗
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div><strong>02</strong><span>Articles</span></div>
+        <div><strong>C++</strong><span>Main focus</span></div>
+        <div><strong>∞</strong><span>Always learning</span></div>
+      </div>
+    </section>
+
+    <section class="articles-section" id="articles">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">THE KNOWLEDGE BASE</span>
+          <h2>Latest <span class="gradient-text">Articles</span></h2>
+        </div>
+        <span class="article-count">02 POSTS</span>
+      </div>
+
+      <div class="article-grid">
+        <article class="article-card">
+          <div class="card-art clean-art">
+            <div class="art-label">SOFTWARE CRAFTSMANSHIP</div>
+            <div class="art-symbol">{ clean }</div>
+            <div class="art-subtitle">READABILITY · DESIGN · QUALITY</div>
+          </div>
+
+          <div class="card-content">
+            <div class="card-meta">
+              <span class="category">BEST PRACTICES</span>
+              <span>6 MIN READ</span>
+            </div>
+
+            <h3>Clean Code: Writing Code That Humans Can Understand</h3>
+
+            <p>
+              Good code does more than work. Learn how meaningful
+              names, focused functions, and thoughtful design make
+              software easier to understand and maintain.
+            </p>
+
+            <a class="read-link" href="articles/clean-code.html">
+              Read article <span>↗</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="article-card">
+          <div class="card-art pointer-art">
+            <div class="art-label">C++ FUNDAMENTALS</div>
+            <div class="art-symbol">0x<span>2A</span> → *</div>
+            <div class="art-subtitle">MEMORY · ADDRESSES · OWNERSHIP</div>
+          </div>
+
+          <div class="card-content">
+            <div class="card-meta">
+              <span class="category">C++ DEVELOPMENT</span>
+              <span>8 MIN READ</span>
+            </div>
+
+            <h3>Understanding Pointers in Modern C++</h3>
+
+            <p>
+              Pointers are one of the most important C++ concepts.
+              Explore memory addresses, dereferencing, object
+              lifetime, and safer ownership with smart pointers.
+            </p>
+
+            <a class="read-link" href="articles/cpp-pointers.html">
+              Read article <span>↗</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="closing-panel">
+      <span class="section-kicker">BEYOND THE BLOG</span>
+      <h2>Learning by <span class="gradient-text">building.</span></h2>
+      <p>
+        My articles reflect concepts I explore while working on
+        personal programming projects. You can follow my progress
+        and explore the source code on GitHub.
+      </p>
+      <a class="button-primary" href="https://github.com/pedicore"
+         target="_blank" rel="noopener noreferrer">
+        Explore my GitHub ↗
+      </a>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span>© 2026 Pedram Ramin. Built with curiosity &amp; code.</span>
+    <a href="../">Back to Portfolio ↑</a>
+  </footer>
+</body>
 </html>
