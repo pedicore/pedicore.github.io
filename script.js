@@ -20,3 +20,45 @@ if (!reducedMotion && 'IntersectionObserver' in window) {
   }, {threshold: .09});
   targets.forEach((el, i) => {el.classList.add('reveal'); el.style.transitionDelay = `${Math.min(i % 4 * 80, 240)}ms`; observer.observe(el);});
 }
+
+const contactForm = document.getElementById("contactForm");
+
+if (contactForm) {
+  const sendButton = document.getElementById("sendButton");
+  const formStatus = document.getElementById("formStatus");
+
+  contactForm.addEventListener("submit", async (event) => {
+    event.preventDefault();
+
+    sendButton.disabled = true;
+    sendButton.textContent = "Sending...";
+    formStatus.textContent = "";
+    formStatus.className = "form-status";
+
+    try {
+      const response = await fetch(contactForm.action, {
+        method: "POST",
+        body: new FormData(contactForm),
+        headers: {
+          Accept: "application/json"
+        }
+      });
+
+      if (response.ok) {
+        formStatus.textContent =
+          "Message sent successfully! Thank you for reaching out.";
+        formStatus.classList.add("success");
+        contactForm.reset();
+      } else {
+        throw new Error("Form submission failed");
+      }
+    } catch (error) {
+      formStatus.textContent =
+        "Unable to send your message. Please try again.";
+      formStatus.classList.add("error");
+    } finally {
+      sendButton.disabled = false;
+      sendButton.textContent = "Send Message ↗";
+    }
+  });
+}
