@@ -1,78 +1,32 @@
+# Pedram Ramin
+### C++ Developer | Desktop Applications | Software Engineering
 
-# Pedram Ramin | Developer Portfolio
-
-### Aspiring C++ Developer | Desktop Applications | Software Engineering
-
-Welcome to my personal developer portfolio!
-
-I'm Pedram, an aspiring C++ developer with a background in IT support, software troubleshooting, and system administration.
-
-My main interests include modern C++, desktop application development, Windows technologies, and game programming.
-
-I enjoy understanding how software works, solving technical problems, and developing practical applications while continuously improving my programming skills.
-
----
-
-## 🌐 Live Portfolio
-
-**[Visit My Portfolio](https://pedicore.github.io/)**
-
-The website showcases my software projects, technical interests, learning journey, and programming articles.
+[**Live Portfolio**](https://pedicore.github.io/) · [**GitHub**](https://github.com/pedicore) · [**LinkedIn**](https://www.linkedin.com/in/pedram-ramin/) · [**Contact**](https://pedicore.github.io/#contact)
 
 ---
 
 ## About Me
 
-My professional background includes approximately three years of experience in IT support and software troubleshooting.
+I'm Pedram Ramin, an aspiring C++ developer with a professional background in IT support, troubleshooting, and system administration.
 
-My responsibilities have included:
+I have approximately three years of experience working with operating systems, software maintenance, technical support, and user account management.
 
-- Operating system installation and configuration
-- Software troubleshooting and technical support
-- Software installation, updates, and patch management
-- User account and permission management
-- System configuration and maintenance
-- General IT support
+Today, my focus is on building practical desktop applications, strengthening my C++ skills, and learning how to design reliable, maintainable software.
 
-I'm currently focusing on expanding my software development skills through practical C++ projects and independent learning.
-
-My long-term goal is to develop reliable, maintainable software and grow professionally as a C++ developer.
-
----
+I'm particularly interested in **modern C++, Qt, Windows development, software architecture, and game programming**.
 
 ## Technical Skills
 
-### Programming
+| Category | Technologies & Skills |
+|---|---|
+| Programming | C++17, Python (foundational knowledge), OOP |
+| Desktop Development | Qt 6 Widgets, Qt Quick/QML (project exposure), Windows API (learning) |
+| Integration | WebView2, SQLite |
+| Game Development | SDL2, game logic, collision detection |
+| Build & Development Tools | CMake, Git, GitHub, VS Code, GCC/G++ |
+| Core Concepts | Debugging, data structures, memory management, software design |
 
-- C++17
-- Python (learning and practical use)
-- Object-oriented programming
-- Basic data structures and algorithms
-- Debugging and problem-solving
-
-### Desktop Development
-
-- Qt 6 Widgets
-- Qt Quick / QML (project experience)
-- Windows API (exploring)
-- WebView2 integration (exploring)
-- SDL2
-
-### Development Tools
-
-- Git and GitHub
-- CMake
-- Visual Studio Code
-- GCC / G++
-
-### Areas of Interest
-
-- Modern C++ development
-- Desktop application architecture
-- Resource and memory management
-- Software design and maintainability
-- Game programming
-- Systems programming
+My primary development language is **C++**. I'm continuously improving my skills through hands-on projects and independent learning.
 
 ---
 
@@ -80,99 +34,81 @@ My long-term goal is to develop reliable, maintainable software and grow profess
 
 ### GX — Desktop Application
 
-**Technologies:** C++17, Qt 6, WebView2
+**C++17 · Qt 6 · WebView2 · SQLite**
 
-**Status:** In Development
+**Status:** Active Development
 
-GX is a desktop application project focused on exploring C++ application architecture, Qt Widgets, and the integration of web-based interfaces with native software.
+GX is a Windows desktop application project focused on combining native C++ functionality with modern user interface technologies.
 
-Development topics include:
+Current development areas include:
 
-- Organizing application logic
-- Managing application data
-- Designing C++ classes
-- Working with Qt
-- Exploring native and embedded web interfaces
+- Object-oriented application architecture
+- Record management and CRUD operations
+- SQLite database integration
+- Qt Widgets and WebView2 integration
+- UUID-based record identification
+- Security architecture and exploration of Windows cryptography APIs
 
-**[View GX on GitHub](https://github.com/pedicore/GX)**
+**[Explore GX on GitHub](https://github.com/pedicore/GX)**
 
 ### MiniEngine — 2D Game Development
 
-**Technologies:** C++17, SDL2
+**C++17 · SDL2**
 
-MiniEngine is a small 2D arcade game project developed to explore fundamental game programming concepts.
+MiniEngine is a small 2D arcade game project built to explore game programming fundamentals.
 
-Topics include:
+Development topics include:
 
-- Game loops
+- Game loops and real-time updates
 - Sprite animation
 - Collision detection
 - Enemy spawning
-- Game logic and state management
+- Game states and gameplay logic
 
-**[View MiniEngine on GitHub](https://github.com/pedicore/MiniEngine)**
+**[Explore MiniEngine on GitHub](https://github.com/pedicore/MiniEngine)**
 
 ### Daylight — Desktop Daily Planner
 
-**Technologies:** C++17, Qt Quick / QML
+**C++17 · Qt Quick/QML**
 
-Daylight is a desktop productivity application project focused on daily planning and graphical interface development.
+Daylight is an experimental desktop productivity application focused on daily planning and graphical interfaces.
 
-It provides an opportunity to explore C++ application logic and Qt-based user interfaces.
+The project has been developed largely with AI assistance and serves as a learning reference for exploring Qt-based application structures and user interfaces.
 
-**[View Daylight on GitHub](https://github.com/pedicore/Daylight)**
+**[Explore Daylight on GitHub](https://github.com/pedicore/Daylight)**
 
 ---
 
 ## Developer Blog
 
-My developer blog contains articles about programming concepts, C++, and software engineering.
+I publish articles about C++, programming fundamentals, and software engineering as part of my learning and knowledge-sharing journey.
 
-The articles are part of my ongoing learning and knowledge-sharing journey.
+| Article | Topic |
+|---|---|
+| [Why C++ Still Matters](https://pedicore.github.io/blog/articles/why-cpp-matters.html) | Performance, RAII, memory management, and modern C++ |
+| [Clean Code: Writing Code That Humans Can Understand](https://pedicore.github.io/blog/articles/clean-code.html) | Readability, naming, and maintainability |
+| [Understanding Pointers in Modern C++](https://pedicore.github.io/blog/articles/cpp-pointers.html) | Pointers, references, ownership, and smart pointers |
 
-### Articles
-
-**1. Why C++ Still Matters**
-
-An exploration of C++ performance, memory management, RAII, zero-cost abstractions, and real-world applications.
-
-[Read Article](https://pedicore.github.io/blog/articles/why-cpp-matters.html)
-
-**2. Clean Code: Writing Code That Humans Can Understand**
-
-An introduction to code readability, meaningful naming, focused functions, and maintainable software design.
-
-[Read Article](https://pedicore.github.io/blog/articles/clean-code.html)
-
-**3. Understanding Pointers in Modern C++**
-
-An explanation of pointers, memory addresses, references, ownership, and smart pointers.
-
-[Read Article](https://pedicore.github.io/blog/articles/cpp-pointers.html)
-
-**[Explore the Developer Blog](https://pedicore.github.io/blog/)**
+**[Visit the Developer Blog](https://pedicore.github.io/blog/)**
 
 ---
 
-## About This Portfolio Website
+## About This Website
 
-This portfolio is a static website hosted on GitHub Pages.
+This repository contains the source code for my personal portfolio, hosted using **GitHub Pages**.
 
-It uses:
+The website includes:
 
-- HTML5 for page structure
-- CSS3 for styling and responsive layouts
-- JavaScript for browser-side interactions
-- SVG graphics for visual elements
-- Formspree for contact form submissions
+- A personal introduction and project showcase
+- A developer blog
+- Responsive layouts
+- A contact form powered by Formspree
 
-**Development Note:**
+**Website technologies:** HTML5, CSS3, JavaScript, and SVG.
 
-My primary programming focus is C++ and desktop software development, not frontend web development.
+**Development transparency:** The portfolio website was assembled and customized with AI assistance. My primary programming focus is C++ and desktop application development; the website is not intended to represent professional proficiency in frontend technologies.
 
-The portfolio website has been assembled and customized with AI assistance. Its frontend implementation should not be interpreted as a demonstration of my personal proficiency in HTML, CSS, or JavaScript.
-
-The website serves as a presentation platform for my software projects, technical interests, and learning progress.
+My software projects have different levels of personal implementation and AI assistance. I aim to be transparent about those distinctions.
 
 ---
 
@@ -180,59 +116,51 @@ The website serves as a presentation platform for my software projects, technica
 
 ```text
 pedicore.github.io/
-|
-|-- index.html
-|-- style.css
-|-- script.js
-|-- README.md
-|
-|-- assets/
-|   |-- mountains.svg
-|   |-- cpp-chip.svg
-|   |-- clean-code.svg
-|   |-- pointers.svg
-|
-|-- blog/
-    |-- index.html
-    |-- blog.css
-    |
-    |-- articles/
-        |-- why-cpp-matters.html
-        |-- clean-code.html
-        |-- cpp-pointers.html
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+├── assets/
+│   ├── mountains.svg
+│   ├── cpp-chip.svg
+│   ├── clean-code.svg
+│   └── pointers.svg
+└── blog/
+    ├── index.html
+    ├── blog.css
+    └── articles/
+        ├── why-cpp-matters.html
+        ├── clean-code.html
+        └── cpp-pointers.html
 ```
+
+---
+
+## Current Focus
+
+I'm currently working on:
+
+- Improving modern C++ and object-oriented programming skills
+- Developing GX with Qt, WebView2, and SQLite
+- Learning Windows security and cryptography concepts
+- Strengthening debugging and software architecture skills
+- Expanding my understanding of game development
+- Building a practical portfolio of software projects
+
+My goal is to grow into a professional C++ developer by building real applications, understanding the underlying technologies, and continuously improving code quality.
 
 ---
 
 ## Contact
 
-The portfolio includes a contact form powered by Formspree.
+I'm open to connecting with developers, discussing technical projects, and exploring junior software development opportunities.
 
-Visitors can send a message directly through the website.
-
-**[Contact Me Through My Portfolio](https://pedicore.github.io/#contact)**
-
-You can also connect with me through:
-
+- **Portfolio:** https://pedicore.github.io/
 - **GitHub:** https://github.com/pedicore
 - **LinkedIn:** https://www.linkedin.com/in/pedram-ramin/
 - **Email:** pedramramin4@gmail.com
 
----
-
-## Current Learning Goals
-
-My current priorities include:
-
-1. Strengthening my knowledge of modern C++.
-2. Improving object-oriented software design.
-3. Building practical desktop applications using Qt.
-4. Understanding memory management and resource ownership.
-5. Developing debugging and problem-solving skills.
-6. Exploring game development and software architecture.
-7. Documenting technical concepts and project progress.
-
-I believe consistent practice, curiosity, and hands-on development are essential for becoming a better software engineer.
+You can also use the [contact form](https://pedicore.github.io/#contact) on my website.
 
 ---
 
@@ -240,10 +168,10 @@ I believe consistent practice, curiosity, and hands-on development are essential
 
 This repository is publicly accessible for portfolio and educational reference purposes.
 
-No general permission to reuse or redistribute its contents is granted unless a separate license is provided.
+Unless a separate license is provided, no general permission to reuse or redistribute its contents is granted.
 
 ---
 
-**Built with curiosity, continuous learning, and AI-assisted web design.**
+*Built through continuous learning, practical development, and AI-assisted web design.*
 
 © 2026 Pedram Ramin
